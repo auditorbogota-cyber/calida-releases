@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "obligatoria": false,
+  "notas": "• Sistema de auto-actualización automática con verificación SHA-256\n• Cifrado avanzado PBKDF2 y bloqueo anti-fuerza bruta\n• Tablero dinámico Res. 3100 con exportación a PowerPoint",
+  "url_exe": "https://github.com/auditorbogota-cyber/calida-releases/releases/download/v1.1.0/Calida.exe",
+  "sha256_exe": "24cb3dfd488415c20587fd0064d782b2d68fe034d3fb2de4bc04bce3d11def5e",
+  "url_py": "https://raw.githubusercontent.com/auditorbogota-cyber/calida-releases/main/gui_app.py",
+  "sha256_py": "3e86cab59303cebb83877362d595e57b876187e7b07e7ebcc80f10fd42f137b7"
+}
